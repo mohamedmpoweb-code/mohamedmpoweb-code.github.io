@@ -6,7 +6,7 @@ A collection of eleven web design projects with interactive 3D scenes, scroll an
 
 ## Preview
 
-Open index.html in a browser. Keep the assets and work folders alongside it. The site includes a reduced-motion mode that follows your device preferences.
+Serve this folder over HTTP with a static server such as npx serve . and open the local URL it prints. Keep the assets and work folders alongside index.html. The site includes a reduced-motion mode that follows your device preferences.
 
 ## Deployment
 
